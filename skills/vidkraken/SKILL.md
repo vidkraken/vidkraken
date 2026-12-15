@@ -58,7 +58,7 @@ Needs an API key: the user gets one at https://vidkraken.com/login (free to star
 
 3. On `COMPLETED`, fetch the file from `downloadUrl`. `actualFormat` is the format delivered and `fileSize` its size in bytes.
 
-Formats (`format`): `1080`, `720`, `480` or `360` for MP4 video; `audio` for the original audio stream (fastest, not re-encoded), `audio-aac` for AAC in M4A, `audio-mp3` for a 320 kbps MP3. The default is `audio`.
+Formats (`format`): `2160` (4K), `1440` (2K), `1080`, `720`, `480` or `360` for MP4 video (clips stop at `1080`); `audio` for the original audio stream (fastest, not re-encoded), `audio-aac` for AAC in M4A, `audio-mp3` for a 320 kbps MP3. The default is `audio`.
 
 Metadata only: `POST https://vidkraken.com/api/v2/info` with `{"url": "..."}` (add `"includeAudioTracks": true` for languages), then poll `GET /api/v2/info/JOB_ID`.
 

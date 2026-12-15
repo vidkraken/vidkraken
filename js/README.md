@@ -4,7 +4,7 @@
 
 **Reliability you can check:** Vid Kraken publishes its download success rate live. The badge above is the share of downloads that completed over the last 30 days ([daily breakdown](https://vidkraken.com/reliability)). Bot detection, proxies, cookies and retries are handled on our servers, so your code never sees YouTube's blocks.
 
-The official JavaScript/TypeScript SDK and CLI for [Vid Kraken](https://vidkraken.com), a REST API for downloading YouTube videos and audio (MP4 from 360p to 1080p and 4K on request, M4A, MP3) without running yt-dlp yourself.
+The official JavaScript/TypeScript SDK and CLI for [Vid Kraken](https://vidkraken.com), a REST API for downloading YouTube videos and audio (MP4 from 360p to 4K, M4A, MP3) without running yt-dlp yourself.
 
 - Zero runtime dependencies, typed, ESM + CommonJS
 - Node.js 18+ (or any runtime with `fetch`; saving files needs Node)
@@ -43,7 +43,7 @@ console.log(job.downloadUrl, job.fileSize, job.actualFormat);
 
 `require("vidkraken")` works the same in CommonJS.
 
-Formats: `"1080"`, `"720"`, `"480"`, `"360"` (MP4), `"audio"` (default: best native audio, usually M4A or WebM, not re-encoded), `"audio-aac"` (M4A), `"audio-mp3"` (320 kbps MP3). Trim with `startTime` / `endTime` (seconds), pick a dubbed track with `language` (`"en"`, `"en-US"`), or pass a `webhookUrl` to be notified instead of polling.
+Formats: `"2160"` (4K), `"1440"` (2K), `"1080"`, `"720"`, `"480"`, `"360"` (MP4; clips stop at `"1080"`), `"audio"` (default: best native audio, usually M4A or WebM, not re-encoded), `"audio-aac"` (M4A), `"audio-mp3"` (320 kbps MP3). Trim with `startTime` / `endTime` (seconds), pick a dubbed track with `language` (`"en"`, `"en-US"`), or pass a `webhookUrl` to be notified instead of polling.
 
 ### Step by step
 

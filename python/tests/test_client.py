@@ -524,6 +524,8 @@ def test_save_file_requires_completed_status(api: FakeAPI) -> None:
     [
         ("1080", "https://cdn/x.mp4", "mp4"),
         ("360", None, "mp4"),
+        ("2160", None, "mp4"),
+        ("1440", None, "mp4"),
         ("audio-mp3", "https://cdn/x.mp3", "mp3"),
         ("audio-aac", "https://cdn/x.m4a", "m4a"),
         ("audio", "https://cdn/x.webm", "webm"),

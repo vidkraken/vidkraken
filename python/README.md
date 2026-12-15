@@ -43,7 +43,7 @@ from vidkraken import VidKraken
 with VidKraken() as vk:  # reads VIDKRAKEN_API_KEY
     done = vk.download_and_wait(
         "https://youtu.be/dQw4w9WgXcQ",
-        format="720",                       # "1080", "720", "480", "360", "audio", "audio-aac", "audio-mp3"
+        format="720",                       # "2160", "1440", "1080", "720", "480", "360", "audio", "audio-aac", "audio-mp3"
         on_progress=lambda s: print(s.status, s.progress and s.progress.percent),
     )
     print(done.download_url, done.actual_format, done.file_size)
@@ -227,7 +227,7 @@ python -m vidkraken --help
 
 | Option | Applies to | Effect |
 |---|---|---|
-| `-f/--format` | `download` | one of `1080`, `720`, `480`, `360`, `audio` (default), `audio-aac`, `audio-mp3` |
+| `-f/--format` | `download` | one of `2160`, `1440`, `1080`, `720`, `480`, `360`, `audio` (default), `audio-aac`, `audio-mp3`; clips (`--start`/`--end`) stop at `1080` |
 | `--start S` / `--end S` | `download` | trim the clip, in seconds |
 | `--language LANG` | `download` | preferred audio track |
 | `-o/--output PATH` | `download` | output file or directory |

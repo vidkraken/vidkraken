@@ -34,8 +34,8 @@ __all__ = [
     "ChannelListing",
 ]
 
-MediaFormat = Literal["1080", "720", "480", "360", "audio", "audio-aac", "audio-mp3"]
-FORMATS: Tuple[str, ...] = ("1080", "720", "480", "360", "audio", "audio-aac", "audio-mp3")
+MediaFormat = Literal["2160", "1440", "1080", "720", "480", "360", "audio", "audio-aac", "audio-mp3"]
+FORMATS: Tuple[str, ...] = ("2160", "1440", "1080", "720", "480", "360", "audio", "audio-aac", "audio-mp3")
 DEFAULT_FORMAT = "audio"
 
 DownloadJobState = Literal["IN_QUEUE", "IN_PROGRESS", "COMPLETED", "FAILED"]

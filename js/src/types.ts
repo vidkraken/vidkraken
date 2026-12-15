@@ -6,7 +6,7 @@
 export type OpenString<T extends string> = T | (string & {});
 
 /** Every media format the API accepts, in documentation order. */
-export const MEDIA_FORMATS = ["1080", "720", "480", "360", "audio", "audio-aac", "audio-mp3"] as const;
+export const MEDIA_FORMATS = ["2160", "1440", "1080", "720", "480", "360", "audio", "audio-aac", "audio-mp3"] as const;
 
 /**
  * Target media format. Numeric values are vertical resolutions delivered as MP4.

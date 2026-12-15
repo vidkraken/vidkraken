@@ -48,7 +48,7 @@ Usage:
   vidkraken me                         Show your plan and remaining balances
 
 Download options:
-  -f, --format <fmt>     1080 | 720 | 480 | 360 | audio | audio-aac | audio-mp3 (default: audio)
+  -f, --format <fmt>     2160 | 1440 | 1080 | 720 | 480 | 360 | audio | audio-aac | audio-mp3 (default: audio)
       --start <time>     Trim start, in seconds or [h:]m:s
       --end <time>       Trim end, in seconds or [h:]m:s
       --language <tag>   Preferred audio language (BCP-47, e.g. en, en-US)
