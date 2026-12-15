@@ -21,7 +21,7 @@ With `VIDKRAKEN_API_KEY` set (free key at https://vidkraken.com/login):
 npx vidkraken download "https://youtu.be/dQw4w9WgXcQ" -f 1080 --start 30 --end 90 -o ./ --json
 ```
 
-Formats: `1080`, `720`, `480`, `360` for MP4, or `audio`, `audio-aac`, `audio-mp3` for an audio clip. `pip install vidkraken` installs the same CLI.
+Formats: `1080`, `720`, `480`, `360` for MP4 (clips stop at 1080p), or `audio`, `audio-aac`, `audio-mp3` for an audio clip. `pip install vidkraken` installs the same CLI.
 
 ## REST API
 

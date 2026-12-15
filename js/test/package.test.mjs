@@ -8,7 +8,7 @@ test("ESM import of the package", async () => {
   const mod = await import("vidkraken");
   assert.equal(typeof mod.VidKraken, "function");
   assert.equal(typeof mod.VidKrakenError, "function");
-  assert.deepEqual([...mod.MEDIA_FORMATS], ["1080", "720", "480", "360", "audio", "audio-aac", "audio-mp3"]);
+  assert.deepEqual([...mod.MEDIA_FORMATS], ["2160", "1440", "1080", "720", "480", "360", "audio", "audio-aac", "audio-mp3"]);
   const vk = new mod.VidKraken({ apiKey: "k", fetch: async () => new Response("{}") });
   assert.equal(vk.baseUrl, "https://vidkraken.com/api/v2");
 });
